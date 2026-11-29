@@ -1,16 +1,15 @@
 class Solution {
 public:
     int maxDepth(string s) {
-        stack<char> st;
+        int count=0;
         int depth=0;
         for(char c:s){
             if(c=='('){
-                st.push(c);
-                int currentdepth=st.size();
-                depth=max(depth,currentdepth);
+                count++;
+                depth=max(depth,count);
             }
             else{
-                if(c==')') st.pop();
+                if(c==')') count--;
             }
         }
         return depth;
