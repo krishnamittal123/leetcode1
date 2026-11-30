@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/krishnamittal123/leetcode1/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/krishnamittal123/leetcode1/tree/master/0069-sqrtx) |
 | [2413-smallest-even-multiple](https://github.com/krishnamittal123/leetcode1/tree/master/2413-smallest-even-multiple) |
 ## Number Theory
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/krishnamittal123/leetcode1/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/krishnamittal123/leetcode1/tree/master/0013-roman-to-integer) |
 | [0128-longest-consecutive-sequence](https://github.com/krishnamittal123/leetcode1/tree/master/0128-longest-consecutive-sequence) |
 | [0242-valid-anagram](https://github.com/krishnamittal123/leetcode1/tree/master/0242-valid-anagram) |
 ## Newton's Method
@@ -125,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/krishnamittal123/leetcode1/tree/master/0013-roman-to-integer) |
 | [0125-valid-palindrome](https://github.com/krishnamittal123/leetcode1/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/krishnamittal123/leetcode1/tree/master/0242-valid-anagram) |
 | [1021-remove-outermost-parentheses](https://github.com/krishnamittal123/leetcode1/tree/master/1021-remove-outermost-parentheses) |
