@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/krishnamittal123/leetcode1/tree/master/0005-longest-palindromic-substring) |
 | [0152-maximum-product-subarray](https://github.com/krishnamittal123/leetcode1/tree/master/0152-maximum-product-subarray) |
 | [0338-counting-bits](https://github.com/krishnamittal123/leetcode1/tree/master/0338-counting-bits) |
 | [0410-split-array-largest-sum](https://github.com/krishnamittal123/leetcode1/tree/master/0410-split-array-largest-sum) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/krishnamittal123/leetcode1/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/krishnamittal123/leetcode1/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/krishnamittal123/leetcode1/tree/master/0013-roman-to-integer) |
 | [0125-valid-palindrome](https://github.com/krishnamittal123/leetcode1/tree/master/0125-valid-palindrome) |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/krishnamittal123/leetcode1/tree/master/0005-longest-palindromic-substring) |
 | [0125-valid-palindrome](https://github.com/krishnamittal123/leetcode1/tree/master/0125-valid-palindrome) |
 ## Stack
 |  |
@@ -156,4 +159,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/krishnamittal123/leetcode1/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/krishnamittal123/leetcode1/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/krishnamittal123/leetcode1/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
