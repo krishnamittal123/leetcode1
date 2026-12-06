@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/krishnamittal123/leetcode1/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/krishnamittal123/leetcode1/tree/master/0004-median-of-two-sorted-arrays) |
+| [0014-longest-common-prefix](https://github.com/krishnamittal123/leetcode1/tree/master/0014-longest-common-prefix) |
 | [0033-search-in-rotated-sorted-array](https://github.com/krishnamittal123/leetcode1/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/krishnamittal123/leetcode1/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/krishnamittal123/leetcode1/tree/master/0035-search-insert-position) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/krishnamittal123/leetcode1/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/krishnamittal123/leetcode1/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/krishnamittal123/leetcode1/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/krishnamittal123/leetcode1/tree/master/0014-longest-common-prefix) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/krishnamittal123/leetcode1/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/krishnamittal123/leetcode1/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/krishnamittal123/leetcode1/tree/master/0125-valid-palindrome) |
@@ -195,4 +197,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/krishnamittal123/leetcode1/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/krishnamittal123/leetcode1/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
