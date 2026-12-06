@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0008-string-to-integer-atoi](https://github.com/krishnamittal123/leetcode1/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/krishnamittal123/leetcode1/tree/master/0013-roman-to-integer) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/krishnamittal123/leetcode1/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0058-length-of-last-word](https://github.com/krishnamittal123/leetcode1/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/krishnamittal123/leetcode1/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/krishnamittal123/leetcode1/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/krishnamittal123/leetcode1/tree/master/0387-first-unique-character-in-a-string) |
