@@ -1,12 +1,15 @@
 class Solution {
 public:
     int lengthOfLastWord(string s) {
-        stringstream ss(s);
-        string word;
-        string last;
-        while(ss>>word){
-            last=word;
+        int i=s.size()-1;
+        int cnt=0;
+        while(i>=0 && s[i]==' '){
+            i--;
         }
-        return last.length();
+        while(i>=0 && s[i]!=' '){
+            cnt++;
+            i--;
+        }
+        return cnt;
     }
 };
