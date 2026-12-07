@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/krishnamittal123/leetcode1/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/krishnamittal123/leetcode1/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/krishnamittal123/leetcode1/tree/master/0242-valid-anagram) |
+| [0345-reverse-vowels-of-a-string](https://github.com/krishnamittal123/leetcode1/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/krishnamittal123/leetcode1/tree/master/0387-first-unique-character-in-a-string) |
 | [1021-remove-outermost-parentheses](https://github.com/krishnamittal123/leetcode1/tree/master/1021-remove-outermost-parentheses) |
 | [1108-defanging-an-ip-address](https://github.com/krishnamittal123/leetcode1/tree/master/1108-defanging-an-ip-address) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/krishnamittal123/leetcode1/tree/master/0005-longest-palindromic-substring) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/krishnamittal123/leetcode1/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/krishnamittal123/leetcode1/tree/master/0125-valid-palindrome) |
+| [0345-reverse-vowels-of-a-string](https://github.com/krishnamittal123/leetcode1/tree/master/0345-reverse-vowels-of-a-string) |
 ## Stack
 |  |
 | ------- |
