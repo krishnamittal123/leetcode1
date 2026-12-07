@@ -1,17 +1,20 @@
 class Solution {
 public:
-    bool isVowel(char c) {
-        return c=='a'||c=='e'||c=='i'||c=='o'||c=='u'||
-               c=='A'||c=='E'||c=='I'||c=='O'||c=='U';
-    }
     string reverseVowels(string s) {
-        int i=0,j=s.size()-1;
-        while(i<j){
-            while(i<j && !isVowel(s[i])) i++;
-            while(i<j && !isVowel(s[j])) j--;
-            swap(s[i],s[j]);
-            i++;
-            j--;
+        string v="";
+        for(char c:s){
+            if(c=='a'||c=='e'||c=='i'||c=='o'||c=='u'||
+               c=='A'||c=='E'||c=='I'||c=='O'||c=='U'){
+                v+=c;
+            }
+        }
+        reverse(v.begin(),v.end());
+        int j=0;
+        for(int i=0;i<s.size();i++){
+            if(s[i]=='a'||s[i]=='e'||s[i]=='i'||s[i]=='o'||s[i]=='u'||
+               s[i]=='A'||s[i]=='E'||s[i]=='I'||s[i]=='O'||s[i]=='U'){
+                s[i]=v[j++];
+            }
         }
         return s;
     }
